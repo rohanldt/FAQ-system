@@ -1,0 +1,17 @@
+# Core framework
+fastapi
+uvicorn
+
+# LLM + RAG dependencies
+langchain
+chromadb
+openai
+tiktoken
+
+# Data handling
+pydantic
+python-dotenv
+
+# Optional (but recommended)
+requests
+typing-extensions
